@@ -57,8 +57,6 @@ function editSong(id) {
         titleInput.value = song.title;
         artistInput.value = song.artist;
         editId = id;
-
-
         formTitle.innerHTML = "🎵 Sửa bài hát";
         submitBtn.innerText = "Cập nhật";
         submitBtn.style.backgroundColor = "#ffa500";
